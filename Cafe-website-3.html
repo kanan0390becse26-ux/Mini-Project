@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kan's Cafe</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* BACKGROUND AND FONT */
+    body {
+      background-color: antiquewhite;
+      font-family: sans-serif;
+      color: darkred;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background-color: darkred;
+    }
+
+    .navbar-brand {
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 2.2rem;
+      color: antiquewhite;
+    }
+
+    .nav-link {
+      color: antiquewhite;
+    }
+
+    .nav-link:hover {
+      color: white;
+    }
+
+    /* WELCOME HEADING */
+    .welcome-heading {
+      font-style: italic;
+    }
+
+    /* LOGIN BUTTON */
+    .login-btn {
+      background-color: darkred;
+      color: white;
+    }
+
+    .login-btn:hover {
+      background-color: maroon;
+      color: white;
+    }
+
+    /* LOGIN IMAGE */
+    .login-img {
+      border-radius: 20px;
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+    }
+
+    /* SECTION HEADINGS */
+    .about-heading,
+    .menu-heading,
+    .contact-heading {
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 3rem;
+    }
+
+    /* ABOUT IMAGES */
+    .about-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    /* MENU IMAGES - extended, fill the whole column */
+    .menu-img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 25px;
+      display: block;
+      box-shadow: 0 10px 25px rgba(139, 0, 0, 0.25);
+    }
+
+    /* MENU ROW */
+    .menu-row {
+      align-items: center;
+      margin-bottom: 70px;
+    }
+
+    /* MENU TEXT */
+    .menu-info {
+      padding: 30px 40px;
+    }
+
+    .menu-info h3 {
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 2rem;
+      color: darkred;
+    }
+
+    .menu-info p {
+      font-family: sans-serif;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    /* MENU PRICE */
+    .menu-price {
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 22px;
+      font-weight: bold;
+      color: darkred;
+    }
+
+    /* CONTACT */
+    .contact-box {
+      max-width: 500px;
+      margin: auto;
+      padding: 25px;
+      border: 2px solid darkred;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: darkred;
+      color: antiquewhite;
+    }
+
+    /* MOBILE */
+    @media (max-width: 767px) {
+      .menu-img {
+        height: 280px;
+      }
+
+      .menu-info {
+        padding: 20px 10px;
+        text-align: center;
+      }
+
+      .login-img {
+        height: 300px;
+        margin-top: 20px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar py-3">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">Kan's Cafe</a>
+
+      <ul class="navbar-nav flex-row flex-wrap gap-3">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#login">Login</a></li>
+      </ul>
+
+    </div>
+  </nav>
+
+  <div class="container mt-5" id="login">
+    <div class="row align-items-center">
+
+      <div class="col-md-6">
+
+        <h2 class="text-center mb-4 welcome-heading">Welcome to Kan's Cafe</h2>
+
+        <form>
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control mb-3" placeholder="Enter your email" required>
+
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control mb-3" placeholder="Enter your password" required>
+
+          <button type="submit" class="btn login-btn w-100">Login</button>
+        </form>
+
+      </div>
+
+      <div class="col-md-6">
+        <img src="KAN.jpg" class="login-img d-block mx-auto" alt="Kan's Cafe">
+      </div>
+
+    </div>
+  </div>
+  <div class="container mt-5" id="about">
+
+    <h2 class="text-center mb-4 about-heading">About Us</h2>
+
+    <p class="text-center">
+      Kan's Cafe is a cafe cum restaurant located in the lush green hills of Kasauli.
+      Situated on the outskirts of Kasauli, our cafe is the perfect place to relax,
+      enjoy the cool mountain air and spend time with family and friends.
+    </p>
+
+    <p class="text-center">
+      We serve fresh coffee, snacks and delicious meals in a warm and cozy setting.
+      Come visit us and enjoy good food with a beautiful view.
+    </p>
+
+    <div class="row g-3 mt-4 mb-5">
+      <div class="col-md-4"><img src="KAN-7.jpg" class="about-img" alt="Cafe view 1"></div>
+      <div class="col-md-4"><img src="KAN3.jpg" class="about-img" alt="Cafe view 2"></div>
+      <div class="col-md-4"><img src="KAN5.jpg" class="about-img" alt="Cafe view 3"></div>
+    </div>
+
+  </div>
+
+  <div class="container mt-5 mb-5" id="menu">
+
+    <h2 class="text-center mb-3 menu-heading">Our Special Menu</h2>
+
+    <p class="text-center mb-5">A taste of happiness in every bite.</p>
+
+    <div class="row menu-row">
+      <div class="col-md-7">
+        <img src="COFFEEE.jpg" class="menu-img" alt="Coffee">
+      </div>
+      <div class="col-md-5 menu-info">
+        <h3>Classic Cappuccino</h3>
+        <p>
+          Freshly brewed espresso topped with creamy
+          steamed milk and soft foam. Perfect for
+          relaxing moments at Kan's Cafe.
+        </p>
+        <div class="menu-price">Rs. 150</div>
+      </div>
+    </div>
+    <div class="row menu-row">
+      <div class="col-md-7 order-1 order-md-2">
+        <img src="PIZZA.jpg" class="menu-img" alt="Pizza">
+      </div>
+      <div class="col-md-5 menu-info order-2 order-md-1">
+        <h3>Wood Fire Pizza</h3>
+        <p>
+          A delicious combination of melted cheese,
+          fresh vegetables and Italian herbs.
+          Prepared with love and served fresh.
+        </p>
+        <div class="menu-price">Rs. 250</div>
+      </div>
+    </div>
+    <div class="row menu-row">
+      <div class="col-md-7">
+        <img src="hc.jpeg" class="menu-img" alt="Hot Chocolate">
+      </div>
+      <div class="col-md-5 menu-info">
+        <h3>Hot Chocolate</h3>
+        <p>
+          A rich and creamy hot chocolate prepared
+          with smooth chocolate and fresh milk.
+          A perfect warm treat for chilly evenings.
+        </p>
+        <div class="menu-price">Rs. 180</div>
+      </div>
+    </div>
+    <div class="row menu-row">
+      <div class="col-md-7 order-1 order-md-2">
+        <img src="sandwich.jpg" class="menu-img" alt="Sandwich">
+      </div>
+      <div class="col-md-5 menu-info order-2 order-md-1">
+        <h3>Fresh Veg Sandwich</h3>
+        <p>
+          Crispy grilled bread filled with fresh
+          vegetables, cheese and creamy sauce.
+          A perfect snack for your evening.
+        </p>
+        <div class="menu-price">Rs. 130</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="container mt-5 mb-5" id="contact">
+
+    <h2 class="text-center mb-4 contact-heading">Contact Us</h2>
+
+    <div class="contact-box">
+      <p><b>Address:</b> Kasauli, Himachal Pradesh</p>
+      <p><b>Phone:</b> +91 9815945300</p>
+      <p><b>Email:</b> kanscafe@gmail.com</p>
+      <p class="mb-0"><b>Opening Hours:</b> 9:00 AM - 9:00 PM</p>
+    </div>
+
+  </div>
+
+  <footer class="text-center py-4">
+    <h4>Kan's Cafe</h4>
+    <p>Enjoy Fresh Food and Coffee With Us!</p>
+    <p class="mb-0">© 2026 Kan's Cafe. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
